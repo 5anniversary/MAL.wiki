@@ -1,4 +1,4 @@
-# MALhttps://github.com/5anniversary/MAL/wiki/_new
+# MAL
 MAL의 에러, 버그, 이슈 추적 / 공지사항 게시를 위해 개설된 저장소입니다.
 
 ## 새 이슈 열기
