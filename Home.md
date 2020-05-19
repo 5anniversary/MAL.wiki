@@ -1,1 +1,1 @@
-- [개인정보 취급방침]()
+- [개인정보 취급방침](https://github.com/5anniversary/MAL/wiki/개인정보-취급-방침)
